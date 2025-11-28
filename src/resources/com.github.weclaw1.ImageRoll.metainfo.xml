@@ -23,4 +23,11 @@
   <developer_name>Robert Węcławski</developer_name>
   <url type="homepage">https://github.com/weclaw1/image-roll</url>
   <url type="bugtracker">https://github.com/weclaw1/image-roll/issues</url>
+  <keywords>
+    <keyword>image viewer</keyword>
+    <keyword>image editor</keyword>
+    <keyword>image manipulation</keyword>
+    <keyword>photo viewer</keyword>
+    <keyword>image viewer software</keyword>
+  </keywords>
 </component>
